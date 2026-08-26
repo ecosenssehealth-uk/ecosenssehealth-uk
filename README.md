@@ -1,6 +1,6 @@
 # ecoSENSSE Health — Infrastructure Overview
 
-*Prepared for EWOR | Confidential — for evaluation purposes only*
+*Confidential — for evaluation purposes only*
 
 ## Approach
 
